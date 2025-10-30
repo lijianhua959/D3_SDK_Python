@@ -1,0 +1,2 @@
+# D3_SDK_Python
+对D3的API进行相应的Python封装以供二次程序开发
